@@ -1,0 +1,7 @@
+incident_id,title,category,impact_sample,urgency_sample,priority_sample,workaround_sample,status,owner_sample
+INC-001,Branch office internet down,Network,Whole branch,High,P1,Switch to backup link,In progress,IT lead
+INC-002,Email not sending for one user,Email,Single user,Medium,P3,Use webmail as fallback,Open,IT support
+INC-003,Shared printer offline,Printing,One floor,Medium,P3,Print to nearest working printer,Open,IT support
+INC-004,Application login error after update,Access,Several users,High,P2,Clear cached credentials,In progress,IT support
+INC-005,Laptop will not power on,Hardware,Single user,High,P2,Issue loaner laptop,In progress,IT support
+INC-006,Wi-Fi drops in meeting room,Network,One room,Low,P4,Use wired connection in that room,Open,IT support
